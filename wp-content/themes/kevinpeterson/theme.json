@@ -1,0 +1,65 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.5/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1160px",
+      "wideSize": "1360px"
+    },
+    "color": {
+      "defaultPalettes": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "kp-ink", "name": "Ink (Background)", "color": "#0c0c0c" },
+        { "slug": "kp-panel", "name": "Panel", "color": "#141414" },
+        { "slug": "kp-line", "name": "Line", "color": "#2b2b2b" },
+        { "slug": "kp-mist", "name": "Mist (Muted text)", "color": "#8f8f8f" },
+        { "slug": "kp-bone", "name": "Bone (Body text)", "color": "#e8e8e8" },
+        { "slug": "kp-white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "slug": "montserrat",
+          "name": "Montserrat",
+          "fontFamily": "\"Montserrat\", sans-serif"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Small (labels)", "size": "0.67rem" },
+        { "slug": "medium", "name": "Medium", "size": "0.95rem" },
+        { "slug": "large", "name": "Large (statement)", "size": "clamp(1.35rem, 2.6vw, 2rem)" },
+        { "slug": "x-large", "name": "XL (section title)", "size": "clamp(2rem, 4.5vw, 3.3rem)" },
+        { "slug": "xx-large", "name": "XXL (hero)", "size": "clamp(3.2rem, 9.5vw, 8.75rem)" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#0c0c0c",
+      "text": "#e8e8e8"
+    },
+    "typography": {
+      "fontFamily": "\"Montserrat\", sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "color": { "text": "#ffffff" },
+        "typography": {
+          "fontFamily": "\"Montserrat\", sans-serif",
+          "fontWeight": "500",
+          "textTransform": "uppercase"
+        }
+      },
+      "link": {
+        "color": { "text": "#e8e8e8" },
+        "typography": { "textDecoration": "none" }
+      }
+    }
+  }
+}

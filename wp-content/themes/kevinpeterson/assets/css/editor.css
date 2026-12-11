@@ -1,0 +1,38 @@
+/*
+ * Block editor canvas tweaks — makes the Gutenberg preview
+ * match the dark front-end design.
+ */
+
+body {
+  background: #0c0c0c;
+  color: #e8e8e8;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Give full-width sections their front-end padding inside the editor. */
+.kp-section {
+  padding-left: clamp(1.25rem, 5vw, 5rem);
+  padding-right: clamp(1.25rem, 5vw, 5rem);
+}
+
+/* The hero cover keeps its height in the canvas. */
+.kp-hero {
+  min-height: 80vh;
+}
+
+/* Works row stays horizontal in the editor too. */
+.kp-works-track {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.kp-works-track .wp-block-image {
+  flex: 0 0 280px;
+}
+
+/* Don't let the parallax pre-scale crop images oddly in the editor. */
+.kp-parallax img {
+  transform: none;
+}
